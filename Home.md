@@ -19,4 +19,6 @@
 
 ![foto python](http://grabilla.com/05109-a454d979-1433-4e46-a808-d855deb65caa.png)
 
+Tras cada linea de comando pulsamos f5 para guardar y nos aparecerá en el archivo que estamos usando. Cada linea se añade a las anteriores.
+
 
