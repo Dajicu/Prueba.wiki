@@ -8,7 +8,8 @@
 
 ![foto](http://grabilla.com/05107-85b076f6-8045-423b-aa34-390e2ad9b3a2.png)
 
-![foto](http://grabilla.com/05107-778605de-dc07-4b36-a117-e7185ed4ae5a.png)
+
+
 
 *cursiva*
 
